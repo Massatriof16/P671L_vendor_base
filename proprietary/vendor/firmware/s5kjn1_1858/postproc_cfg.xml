@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-FileCopyrightText: 2022-2023 Unisoc (Shanghai) Technologies Co., Ltd
+SPDX-License-Identifier: LicenseRef-Unisoc-General-1.0
+
+Copyright 2022-2023 Unisoc (Shanghai) Technologies Co., Ltd.
+Licensed under the Unisoc General Software License, version 1.0 (the License);
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+https://www.unisoc.com/en_us/license/UNISOC_GENERAL_LICENSE_V1.0-EN_US
+Software distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OF ANY KIND, either express or implied.
+See the Unisoc General Software License, version 1.0 for more details.
+-->
+<postproc_cfg>
+    <sensor_name>s5kjn1_1858</sensor_name>
+    <versionid>0x000C0019</versionid>
+    <scenario_num>73</scenario_num>
+    <scenario alia="com">
+        <id>0x0000000000000000</id>
+        <postprocfile_num>4</postprocfile_num>
+        <postprocfile name="USD_param.xml">
+            <param>com</param>
+        </postprocfile>
+        <postprocfile name="mfnr5.2.xml">
+            <param>com</param>
+        </postprocfile>
+        <postprocfile name="mfnr_sd.xml">
+            <param>com</param>
+        </postprocfile>
+        <postprocfile name="mfsr.xml">
+            <param>com</param>
+        </postprocfile>
+    </scenario>
+    <scenario alia="prv0">
+        <id>0x0000010000000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0">
+        <id>0x0000050000000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap1">
+        <id>0x0000060000000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_face">
+        <id>0x0000050000010000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap1_face">
+        <id>0x0000060000010000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="video0">
+        <id>0x0000090000000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="video0_zoom">
+        <id>0x0000090000000001</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_night">
+        <id>0x0000010100000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_night">
+        <id>0x0000050100000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_night_zoom">
+        <id>0x0000050100000001</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_hdr">
+        <id>0x0000010001000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_hdr">
+        <id>0x0000050001000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_flash">
+        <id>0x0000010002000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_flash">
+        <id>0x0000050002000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_zoom">
+        <id>0x0000010000000001</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_zoom2x">
+        <id>0x0000010000000002</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_zoom4x">
+        <id>0x0000010000000003</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_zoom6x">
+        <id>0x0000010000000004</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_zoom8x">
+        <id>0x0000010000000005</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_zoom10x">
+        <id>0x0000010000000006</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_zoom">
+        <id>0x0000050000000001</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_zoom2x">
+        <id>0x0000050000000002</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_zoom4x">
+        <id>0x0000050000000003</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_zoom6x">
+        <id>0x0000050000000004</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_zoom8x">
+        <id>0x0000050000000005</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_zoom10x">
+        <id>0x0000050000000006</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_panorama">
+        <id>0x0000010400000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="thirdapp_prv0">
+        <id>0x000A010000000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="thirdapp_cap0">
+        <id>0x000A050000000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_sr">
+        <id>0x0000050000000007</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="thirdapp_cap0_flash">
+        <id>0x000A050002000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_flash_zoom">
+        <id>0x0000010002000001</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_flash_zoom2x">
+        <id>0x0000010002000002</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_flash_zoom4x">
+        <id>0x0000010002000003</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_flash_zoom6x">
+        <id>0x0000010002000004</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_flash_zoom8x">
+        <id>0x0000010002000005</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_flash_zoom10x">
+        <id>0x0000010002000006</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_flash_zoom2x">
+        <id>0x0000050002000002</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_flash_zoom4x">
+        <id>0x0000050002000003</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_flash_zoom6x">
+        <id>0x0000050002000004</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_flash_zoom8x">
+        <id>0x0000050002000005</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_flash_zoom10x">
+        <id>0x0000050002000006</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_hdr_zoom">
+        <id>0x0000010001000001</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_hdr_zoom4x">
+        <id>0x0000010001000003</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_hdr_zoom2x">
+        <id>0x0000010001000002</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_hdr_zoom6x">
+        <id>0x0000010001000004</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_hdr_zoom8x">
+        <id>0x0000010001000005</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_hdr_zoom10x">
+        <id>0x0000010001000006</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="video0_zoom2x">
+        <id>0x0000090000000002</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="video0_zoom4x">
+        <id>0x0000090000000003</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="video0_zoom6x">
+        <id>0x0000090000000004</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="video0_zoom8x">
+        <id>0x0000090000000005</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="video0_zoom10x">
+        <id>0x0000090000000006</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_night_zoom">
+        <id>0x0000010100000001</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_night_zoom2x">
+        <id>0x0000010100000002</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_night_zoom4x">
+        <id>0x0000010100000003</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_night_zoom6x">
+        <id>0x0000010100000004</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_night_zoom8x">
+        <id>0x0000010100000005</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="prv0_night_zoom10x">
+        <id>0x0000010100000006</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_night_zoom2x">
+        <id>0x0000050100000002</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_night_zoom4x">
+        <id>0x0000050100000003</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_night_zoom6x">
+        <id>0x0000050100000004</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_night_zoom8x">
+        <id>0x0000050100000005</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_night_zoom10x">
+        <id>0x0000050100000006</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="cap0_face_sr">
+        <id>0x0000050000010007</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="mode-c1">
+        <id>0x00000F0000000000</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="mode-c1_zoom">
+        <id>0x00000F0000000001</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="mode-c1_zoom2x">
+        <id>0x00000F0000000002</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="mode-c1_zoom4x">
+        <id>0x00000F0000000003</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="mode-c1_zoom6x">
+        <id>0x00000F0000000004</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="mode-c1_zoom8x">
+        <id>0x00000F0000000005</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+    <scenario alia="mode-c1_zoom10x">
+        <id>0x00000F0000000006</id>
+        <postprocfile_num>0</postprocfile_num>
+    </scenario>
+</postproc_cfg>

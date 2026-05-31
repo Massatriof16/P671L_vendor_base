@@ -1,0 +1,10 @@
+{
+    "featureConfig": [
+        "com.tran.mid.storage.external.sdcard.support",
+        "com.tran.mid.gps.support",
+        "com.tran.mid.other.light.ring.support"
+    ],
+    "params": {
+        "camera_front_flash_type": "flash"
+    }
+}

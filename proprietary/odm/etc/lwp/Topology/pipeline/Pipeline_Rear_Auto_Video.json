@@ -1,0 +1,146 @@
+{
+    "DataLicense": "LicenseRef-Unisoc-General-1.0",
+    "DataCopyright": "2022 Unisoc (Shanghai) Technologies Co., Ltd.",
+    "name": "Pipeline_Rear_Auto_Video",
+    "stream": "video_stream",
+    "nodes": [
+        {
+            "type": "DummyNode",
+            "vendor": "SPRD",
+            "id": "SourceNode0"
+        },
+        {
+            "type": "DummyNode",
+            "vendor": "SPRD",
+            "id": "SourceNode2"
+        },
+        {
+            "type": "DummyNode",
+            "vendor": "SPRD",
+            "id": "SourceNode3"
+        },
+        {
+            "type": "DummyNode",
+            "vendor": "SPRD",
+            "id": "SinkNode"
+        },
+        {
+            "type": "DeWarpingNode",
+            "vendor": "SPRD",
+            "id": "video_DeWarping"
+        },
+        {
+            "type": "ModeRouterNode",
+            "vendor": "SPRD",
+            "id": "video_ModeRouter"
+        },
+        {
+            "type": "TranMorphoEisNode",
+            "vendor": "TRAN",
+            "id": "video_TranEIS"
+        },
+        {
+            "type": "WaterMarkNode",
+            "vendor": "SPRD",
+            "id": "video_WaterMark"
+        },
+        {
+            "type": "TranAlgoPluginNode",
+            "vendor": "TRAN",
+            "id": "rec_TranAlgoPlugin"
+        }
+    ],
+    "rootNodes": ["SourceNode0","SourceNode2","SourceNode3"],
+    "linkages": [
+        {
+            "from": {
+                "name": "SourceNode0",
+                "port": "result_out"
+            },
+            "to": {
+                "name": "video_ModeRouter",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "SourceNode2",
+                "port": "result_out"
+            },
+            "to": {
+                "name": "video_DeWarping",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "video_DeWarping",
+                "port": "out0"
+            },
+            "to": {
+                "name": "video_ModeRouter",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "SourceNode3",
+                "port": "result_out"
+            },
+            "to": {
+                "name": "video_ModeRouter",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "video_ModeRouter",
+                "port": "normal"
+            },
+            "to": {
+                "name": "rec_TranAlgoPlugin",
+                "port": "rec_in"
+            }
+        },
+        {
+            "from": {
+                "name": "rec_TranAlgoPlugin",
+                "port": "rec_out"
+            },
+            "to": {
+                "name": "video_WaterMark",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "video_WaterMark",
+                "port": "out0"
+            },
+            "to": {
+                "name": "SinkNode",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "video_ModeRouter",
+                "port": "eis"
+            },
+            "to": {
+                "name": "video_TranEIS",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "video_TranEIS",
+                "port": "out0"
+            },
+            "to": {
+                "name": "rec_TranAlgoPlugin",
+                "port": "rec_in"
+            }
+        }
+    ]
+}

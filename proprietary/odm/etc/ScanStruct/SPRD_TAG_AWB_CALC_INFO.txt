@@ -1,0 +1,47 @@
+awb_ctrl_calc_result path = /work/cq_jenkins/workspace/SCT615U_P671L_USER_SPLIT_BUILD_SR/gerrit-cq.transsion.com/code_vendor/vendor/sprd/modules/libcamera/iss/ScanStruct/../../ispalg/common/inc/isp_common_types.h
+struct awb_ctrl_calc_result {
+	struct awb_ctrl_gain gain;
+	struct awb_ctrl_offset offset;
+	cmr_u32 ct;
+	cmr_u32 awb_ccm;
+	cmr_u32 use_ccm;
+	cmr_u16 ccm[9];
+	cmr_u32 update_gain;
+	cmr_u32 update_ccm;
+	struct tg_awb_ctrl_alc_log log_awb;
+	cmr_u32 frame_id;
+	cmr_u32 wb_mode;
+//[ITD][PLBELFL-439]add support Fyawb. hong.zhang@transsion.com, 2022-6-21, start
+#ifdef TRANS_CAMERA_FYAWB
+	cmr_u32 trans_use_ccm;
+	cmr_u32 trans_use_hsv; //Fy
+#ifdef CONFIG_ISP_2_5
+	struct isp_fy_ai_hsv_info hsv_cur; //Fy
+#elif defined CONFIG_ISP_2_8
+	struct isp_fy_ai_hsv_info_v1 hsv_cur;
+#endif
+#endif
+//[ITD][PLBELFL-439]add end. hong.zhang@transsion.com, 2022-6-21, end
+};
+
+awb_ctrl_gain path = /work/cq_jenkins/workspace/SCT615U_P671L_USER_SPLIT_BUILD_SR/gerrit-cq.transsion.com/code_vendor/vendor/sprd/modules/libcamera/iss/ScanStruct/../../ispalg/common/inc/isp_common_types.h
+struct awb_ctrl_gain {
+	cmr_u32 r;
+	cmr_u32 g;
+	cmr_u32 b;
+	cmr_u16 ccm[9];
+};
+
+awb_ctrl_offset path = /work/cq_jenkins/workspace/SCT615U_P671L_USER_SPLIT_BUILD_SR/gerrit-cq.transsion.com/code_vendor/vendor/sprd/modules/libcamera/iss/ScanStruct/../../ispalg/common/inc/isp_common_types.h
+struct awb_ctrl_offset {
+	cmr_u32 r_offset;
+	cmr_u32 g_offset;
+	cmr_u32 b_offset;
+};
+
+tg_awb_ctrl_alc_log path = /work/cq_jenkins/workspace/SCT615U_P671L_USER_SPLIT_BUILD_SR/gerrit-cq.transsion.com/code_vendor/vendor/sprd/modules/libcamera/iss/ScanStruct/../../ispalg/common/inc/isp_common_types.h
+struct tg_awb_ctrl_alc_log {
+	cmr_u8 *log;
+	cmr_u32 size;
+};
+

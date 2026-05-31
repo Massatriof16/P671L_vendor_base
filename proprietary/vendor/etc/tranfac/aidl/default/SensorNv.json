@@ -1,0 +1,30 @@
+{
+  "ACCELEROMETER": [
+    {
+      "caliType": "DEFAULT",
+      "path": "/mnt/vendor/productinfo/sensor_calibration_data/acc",
+      "intSize": 3
+    }
+  ],
+  "GYROSCOPE": [
+    {
+      "caliType": "DEFAULT",
+      "path": "/mnt/vendor/productinfo/sensor_calibration_data/gyro",
+      "intSize": 3
+    }
+  ],
+  "PROXIMITY": [
+    {
+      "caliType": "DEFAULT",
+      "path": "/mnt/vendor/productinfo/sensor_calibration_data/proximity",
+      "intSize": 3
+    }
+  ],
+  "LIGHT": [
+    {
+      "caliType": "DEFAULT",
+      "path": "/mnt/vendor/productinfo/sensor_calibration_data/light",
+      "intSize": 2
+    }
+  ]
+}

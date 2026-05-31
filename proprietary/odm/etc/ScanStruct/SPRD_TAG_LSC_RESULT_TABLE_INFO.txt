@@ -1,0 +1,9 @@
+alsc_update_info path = /work/cq_jenkins/workspace/SCT615U_P671L_USER_SPLIT_BUILD_SR/gerrit-cq.transsion.com/code_vendor/vendor/sprd/modules/libcamera/iss/ScanStruct/../../ispalg/lsc/inc/lsc_adv.h
+struct alsc_update_info {
+	cmr_u32 alsc_update_flag;
+	cmr_u16 can_update_dest;
+	cmr_u16 *lsc_buffer_addr;
+	cmr_u16 *offline_lsc_buffer_addr;
+	cmr_u32 frame_id;
+};
+

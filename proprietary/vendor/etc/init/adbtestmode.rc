@@ -1,0 +1,10 @@
+#SDD: add for enable adb debugging by qiang.zhang6 20230509
+on boot
+   exec - root system -- /vendor/bin/adbtestmode
+
+on property:persist.vendor.itel.adbmode=true
+   setprop persist.sys.usb.config "adb"
+
+on property:persist.vendor.itel.adbmode=false
+   setprop persist.sys.usb.config "none"
+

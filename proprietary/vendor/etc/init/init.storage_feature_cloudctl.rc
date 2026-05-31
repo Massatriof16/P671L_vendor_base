@@ -1,0 +1,10 @@
+on fs
+    start storage_feature_cloudctl
+
+service storage_feature_cloudctl /vendor/bin/storage_feature_cloudctl
+    user root
+    group system
+    oneshot
+    disabled
+
+

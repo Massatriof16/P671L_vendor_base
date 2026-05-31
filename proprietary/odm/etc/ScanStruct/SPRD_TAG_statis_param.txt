@@ -1,0 +1,6 @@
+statis_param path = /work/cq_jenkins/workspace/SCT615U_P671L_USER_SPLIT_BUILD_SR/gerrit-cq.transsion.com/code_vendor/vendor/sprd/modules/libcamera/iss/ScanStruct/../../pss/isp2.7/middleware/inc/pss_param_info.h
+struct statis_param {
+	void *ptr;
+	cmr_u32 size;
+};
+

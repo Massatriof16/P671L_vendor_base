@@ -1,0 +1,8 @@
+{
+    "featureConfig": {
+        "tranfac.other.sdcard.external": "",
+        "tranfac.camera.flashlight.front": "",
+        "tranfac.camera.dummy.ids": "slot_2",
+        "tranfac.connect.gps": ""
+    }
+}

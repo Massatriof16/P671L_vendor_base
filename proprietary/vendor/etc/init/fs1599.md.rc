@@ -1,0 +1,5 @@
+on post-fs-data
+
+    chmod 666 /sys/kernel/extpa/fsm_init
+    chmod 666 /sys/kernel/extpa/fsm_scene
+    chmod 666 /sys/kernel/extpa/select_mode

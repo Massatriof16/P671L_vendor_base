@@ -1,0 +1,21 @@
+#STD: hongkuan.ji add ffu fw dir for FFU start
+on post-fs
+    restorecon_recursive /tranfs/
+    chmod 777 /tranfs/
+    chown system system /tranfs/
+
+on post-fs-data
+    mkdir /tranfs/ffu 0700 system shell
+    chmod 0777 /tranfs/ffu
+    mkdir /tranfs/MemTestConfig 0700 system shell
+    chmod 0777 /tranfs/MemTestConfig
+#STD: hongkuan.ji add ffu fw dir for FFU end
+
+#stability add for console debug by lei.zhang8 20230904 start
+on property:ro.boot.consoledebug=1 && property:ro.debuggable=0
+    start console
+#stability add for console debug by lei.zhang8 20230904 end
+#stability:add log store by lei.zhang8 2024.01.18 start
+on property:service.bootanim.exit=1
+    write /proc/boot_step 1
+#stability:add log store by lei.zhang8 2024.01.18 end

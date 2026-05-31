@@ -1,0 +1,33 @@
+service vendor.engpcclientlte /vendor/bin/engpc
+    class core
+    user root
+    group system radio shell net_bt_admin input audio wifi media camera nfc
+    oneshot
+#BSP:add cali auto shutdown after 30 min by lei.liu7 20230802 start
+service shutdown_usbdis /bin/sh -c "sleep 1800&& reboot -p"
+    disabled
+    seclabel u:r:shell:s0
+#BSP:add cali auto shutdown after 30 min by lei.liu7 20230802  end
+
+on property:vendor.flag.engpc.restart=1
+    restart vendor.engpcclientlte
+
+on property:vendor.ro.bootmode=cali && property:vendor.flag.sys.usb.config=1
+    setprop sys.usb.config vser
+
+on property:vendor.ro.bootmode=cali && property:sys.usb.state=vser
+    setprop vendor.sys.usb.state vser
+
+on property:vendor.ro.bootmode=cali && property:vendor.flag.sys.5gusb.config=1
+    setprop sys.usb.config vser,gser
+
+on property:vendor.ro.bootmode=cali && property:sys.usb.state=vser,gser
+    setprop vendor.sys.usb.state vser,gser
+
+#BSP:add cali auto shutdown after 30 min by lei.liu7 20230802 start
+on property:vendor.ro.bootmode=cali && property:vendor.transsion.cali.usb.state=disconnected
+    start shutdown_usbdis
+
+on property:vendor.ro.bootmode=cali && property:vendor.transsion.cali.usb.state=connected
+    stop shutdown_usbdis
+#BSP:add cali auto shutdown after 30 min by lei.liu7 20230802 end
